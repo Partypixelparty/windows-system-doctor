@@ -1,0 +1,7 @@
+# Ignore local logs, temporary outputs, and backup exports
+*.log
+*.reg
+*.tmp
+scratch/
+Backups/
+SystemDoctorBackups/
